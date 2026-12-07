@@ -208,15 +208,26 @@ I practice Data Structures and Algorithms and solve coding problems using Python
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahmoud-ragab-dev&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoud-ragab-dev&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=mahmoud-ragab-dev&show_icons=true&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoud-ragab-dev&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=mahmoud-ragab-dev&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://streak-stats.demolab.com?user=mahmoud-ragab-dev&theme=tokyonight&hide_border=true"
+    width="70%"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
----
 
 ## 🌐 Connect With Me
 
