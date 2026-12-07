@@ -1,8 +1,8 @@
 
-<!-- =============== AI PROFILE HEADER =============== -->
+<!-- =============== AI & DATA PROFILE HEADER =============== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=230&section=header&text=Mahmoud%20Ragab&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=230&section=header&text=Mahmoud%20Ragab&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Data%20Analysis&descAlignY=60&descSize=16" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Mahmoud Ragab</h1>
@@ -12,7 +12,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Learner;Python+Developer;Building+My+Future+in+AI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Learner;Python+Developer;Data+Analysis+Learner;Building+My+Future+in+Technology" />
 </p>
 
 <p align="center">
@@ -28,14 +28,14 @@
 
 ## 🧠 About Me
 
-I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence student passionate about Artificial Intelligence, Machine Learning, and Software Development.
+I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence student interested in Artificial Intelligence, Machine Learning, Data Analysis, and Software Development.
 
-- 🤖 Interested in AI and Machine Learning.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 🐍 Practicing Python and different programming languages.
-- 📊 Exploring Data Science and Data Analysis.
+- 📊 Learning Data Analysis and Data Visualization.
 - 🧩 Studying Data Structures and Algorithms.
-- 🧠 Learning how intelligent systems work.
-- 🚀 Building projects and improving my technical skills.
+- 🧠 Exploring Machine Learning and Deep Learning concepts.
+- 🚀 Building practical projects and improving my technical skills.
 
 ---
 
@@ -60,6 +60,7 @@ I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence student pa
 - Classification
 - Model Evaluation
 - Data Preprocessing
+- Feature Importance
 
 ### Deep Learning
 - Convolutional Neural Networks (CNN)
@@ -81,6 +82,21 @@ I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence student pa
 
 ---
 
+## 📊 Data Analysis & Visualization
+
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Preprocessing
+- Data Analysis
+- Data Visualization
+- Microsoft Excel
+- Pivot Tables and Charts
+- Interactive Dashboards
+- SQL for Data Analysis
+- Python for Data Analysis (Learning)
+
+---
+
 ## 🧩 Computer Science Fundamentals
 
 - Object-Oriented Programming (OOP)
@@ -92,21 +108,10 @@ I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence student pa
 
 ---
 
-## 📊 Data Analysis & Visualization
-
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Data Preprocessing
-- Data Visualization
-- Excel Dashboards
-- Pivot Tables and Charts
-
----
-
 ## 🛠️ Tools & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,googlecolab&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark" />
 </p>
 
 - Git & GitHub
@@ -160,9 +165,9 @@ Intermediate practical training projects focused on Machine Learning and Deep Le
 
 ### 03. University Projects
 
-A collection of academic projects developed during my Computer Science studies.
+A collection of academic projects developed during my Computer Science and Artificial Intelligence studies.
 
-**Topics:** Programming, Artificial Intelligence, Algorithms, and Databases.
+**Topics:** Programming, Artificial Intelligence, Algorithms, Databases, and Software Engineering.
 
 <p>
   <a href="https://github.com/mahmoud-ragab-dev/University-Projects">
@@ -172,15 +177,22 @@ A collection of academic projects developed during my Computer Science studies.
 
 ---
 
-### 04. Excel Projects
+### 04. Data Analysis – Projects & Learning Journey
 
-Practical Excel projects involving data analysis, dashboards, and visualization.
+A collection of practical Data Analysis projects, assignments, and dashboards completed during my learning journey.
 
-**Topics:** Data Cleaning, Pivot Tables, Excel Formulas, and Interactive Dashboards.
+**Featured Projects:**
+
+- Hotel Booking Analysis Dashboard – analyzing bookings, cancellations, customer segments, and revenue.
+- USA Retail Sales Dashboard – visualizing retail sales data using Excel.
+
+**Topics:** Data Analysis, Data Cleaning, Excel Dashboards, Data Visualization, SQL, and Python.
+
+**Tools:** Microsoft Excel.
 
 <p>
-  <a href="https://github.com/mahmoud-ragab-dev/Excel-Projects">
-    <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/mahmoud-ragab-dev/Data-Analysis">
+    <img src="https://img.shields.io/badge/VIEW_DATA_ANALYSIS-06B6D4?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -228,6 +240,7 @@ I practice Data Structures and Algorithms and solve coding problems using Python
   />
 </p>
 
+---
 
 ## 🌐 Connect With Me
 
