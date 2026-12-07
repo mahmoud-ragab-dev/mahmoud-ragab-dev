@@ -1,62 +1,85 @@
 
-<!-- ==================== HEADER ==================== -->
+<!-- =============== AI PROFILE HEADER =============== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=230&section=header&text=Mahmoud%20Ragab&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning&descAlignY=60&descSize=18" width="100%" />
+</p>
 
 <h1 align="center">Hi 👋, I'm Mahmoud Ragab</h1>
 
-<h3 align="center">Computer Science & Artificial Intelligence Student</h3>
+<h3 align="center">
+  Computer Science & Artificial Intelligence Student
+</h3>
 
 <p align="center">
-  AI & Machine Learning | Python | Data Science | Problem Solving
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Learner;Python+Developer;Always+Learning+and+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Learner;Python+Developer;Building+My+Future+in+AI" />
 </p>
 
 <p align="center">
   <a href="https://github.com/mahmoud-ragab-dev">
-    <img src="https://img.shields.io/badge/GitHub-Mahmoud--Ragab--Dev-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-0F172A?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/Mahmoudragab23/">
-    <img src="https://img.shields.io/badge/LeetCode-Mahmoudragab23-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
+## 🧠 About Me
 
-## 👨‍💻 About Me
+I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence student passionate about Artificial Intelligence, Machine Learning, and Software Development.
 
-Hello! I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence student interested in Artificial Intelligence, Machine Learning, and Software Development.
-
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🐍 Working with Python and different programming languages.
-- 📊 Interested in Data Analysis and Data Visualization.
-- 🧠 Studying Data Structures, Algorithms, and Problem Solving.
-- 💻 Exploring different areas of Computer Science.
-- 🚀 Always learning, practicing, and building new projects.
+- 🤖 Interested in AI and Machine Learning.
+- 🐍 Practicing Python and different programming languages.
+- 📊 Exploring Data Science and Data Analysis.
+- 🧩 Studying Data Structures and Algorithms.
+- 🧠 Learning how intelligent systems work.
+- 🚀 Building projects and improving my technical skills.
 
 ---
-
-<!-- ==================== PROGRAMMING LANGUAGES ==================== -->
 
 ## 💻 Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,mysql" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,mysql&theme=dark" />
 </p>
 
-- Python
-- C
-- C++
-- C#
-- Java
-- SQL / MySQL
+<p align="center">
+  Python • C • C++ • C# • Java • SQL
+</p>
 
 ---
 
-<!-- ==================== COMPUTER SCIENCE ==================== -->
+## 🤖 AI & Machine Learning
+
+### Machine Learning
+- Linear Regression
+- Logistic Regression
+- Random Forest
+- Classification
+- Model Evaluation
+- Data Preprocessing
+
+### Deep Learning
+- Convolutional Neural Networks (CNN)
+- Image Classification
+- TensorFlow / Keras
+
+### Python Libraries
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=numpy,tensorflow,pytorch&theme=dark" />
+</p>
+
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- TensorFlow
+- Keras
+
+---
 
 ## 🧩 Computer Science Fundamentals
 
@@ -69,58 +92,21 @@ Hello! I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence stu
 
 ---
 
-<!-- ==================== AI & ML ==================== -->
-
-## 🤖 Artificial Intelligence & Machine Learning
-
-### Machine Learning Algorithms
-
-- Linear Regression
-- Logistic Regression
-- Random Forest
-- Classification
-- Model Evaluation
-
-### Deep Learning
-
-- Convolutional Neural Networks (CNN)
-- Image Classification
-- TensorFlow / Keras
-
-### Python Libraries
-
-<p>
-  <img src="https://skillicons.dev/icons?i=numpy,sklearn,tensorflow" />
-</p>
-
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn
-- TensorFlow
-- Keras
-
----
-
-<!-- ==================== DATA ANALYSIS ==================== -->
-
 ## 📊 Data Analysis & Visualization
 
 - Data Cleaning
-- Data Preprocessing
 - Exploratory Data Analysis (EDA)
+- Data Preprocessing
 - Data Visualization
 - Excel Dashboards
 - Pivot Tables and Charts
 
 ---
 
-<!-- ==================== TOOLS ==================== -->
-
 ## 🛠️ Tools & Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,pycharm" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,googlecolab&theme=dark" />
 </p>
 
 - Git & GitHub
@@ -132,37 +118,29 @@ Hello! I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence stu
 
 ---
 
-<!-- ==================== PROJECTS ==================== -->
+## 🚀 Featured Projects
 
-## 📂 Projects & Practical Work
+### 01. AI & Machine Learning – Training Level 0
 
-### 🤖 AI & Machine Learning
-
-#### 1. AI & Machine Learning – Training Level 0
-
-Beginner-level practical projects completed during my AI and Machine Learning training at Pathline.
+Beginner-level practical training projects at Pathline.
 
 **Projects:**
 - House Price Prediction using Linear Regression.
 - Student Performance Prediction using Classification.
 
-**Topics:**
-- Data Exploration and Analysis.
-- Data Preprocessing.
-- Linear Regression.
-- Classification.
-- Train-Test Split.
-- Model Evaluation.
-
 **Technologies:** Python, NumPy, Pandas, Matplotlib, Scikit-learn.
 
-🔗 [View Repository](https://github.com/mahmoud-ragab-dev/AI-Machine-Learning-Training-Level-0)
+<p>
+  <a href="https://github.com/mahmoud-ragab-dev/AI-Machine-Learning-Training-Level-0">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-#### 2. Pathline – AI & Machine Learning Training Level 2
+### 02. Pathline – AI & Machine Learning Training Level 2
 
-Intermediate-level practical training projects focused on Machine Learning and Deep Learning.
+Intermediate practical training projects focused on Machine Learning and Deep Learning.
 
 **Projects & Tasks:**
 - Data Preprocessing.
@@ -172,83 +150,73 @@ Intermediate-level practical training projects focused on Machine Learning and D
 
 **Technologies:** Python, NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, Keras.
 
-🔗 [View Repository](https://github.com/mahmoud-ragab-dev/Pathline-AI-Machine-Learning)
+<p>
+  <a href="https://github.com/mahmoud-ragab-dev/Pathline-AI-Machine-Learning">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-#### 3. Treasure Hunt – Energy Optimization
+### 03. University Projects
 
-An academic AI project combining Breadth-First Search (BFS) and Genetic Algorithm to solve a grid-based energy optimization problem.
+A collection of academic projects developed during my Computer Science studies.
 
-**Main Concepts:**
-- Breadth-First Search (BFS).
-- Genetic Algorithm.
-- Search Algorithms.
-- Energy Optimization.
+**Topics:** Programming, Artificial Intelligence, Algorithms, and Databases.
 
-**Technologies:** Python, NumPy, Matplotlib.
-
----
-
-### 📊 Data Analysis Projects
-
-- Hotel Booking Data Analysis and Interactive Dashboard.
-- Excel Data Analysis and Visualization.
-- Data Cleaning and Exploratory Data Analysis.
-
-**Tools:** Microsoft Excel, Python, Pandas, Matplotlib.
+<p>
+  <a href="https://github.com/mahmoud-ragab-dev/University-Projects">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-### 💻 Programming & University Projects
+### 04. Excel Projects
 
-- C++ Programming Assignments.
-- C# Programming Exercises.
-- Java and Object-Oriented Programming.
-- SQL and MySQL Database Projects.
-- Data Structures and Algorithms Exercises.
+Practical Excel projects involving data analysis, dashboards, and visualization.
+
+**Topics:** Data Cleaning, Pivot Tables, Excel Formulas, and Interactive Dashboards.
+
+<p>
+  <a href="https://github.com/mahmoud-ragab-dev/Excel-Projects">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-<!-- ==================== LEETCODE ==================== -->
-
-## 🧠 Problem Solving & LeetCode
+## 🧠 LeetCode & Problem Solving
 
 I practice Data Structures and Algorithms and solve coding problems using Python.
 
 <p align="center">
   <a href="https://leetcode.com/u/Mahmoudragab23/">
-    <img src="https://img.shields.io/badge/LeetCode-View%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
-| Difficulty | Problems Solved |
+| Difficulty | Solved |
 |:---|:---:|
 | 🟢 Easy | 25 |
 | 🟡 Medium | 5 |
 | 🔴 Hard | 0 |
 | **Total** | **30** |
 
-**Main Language:** Python 3
-
 ---
 
-<!-- ==================== GITHUB STATS ==================== -->
-
-## 📈 GitHub Statistics
+## 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahmoud-ragab-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoud-ragab-dev&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahmoud-ragab-dev&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoud-ragab-dev&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mahmoud-ragab-dev&theme=tokyonight&hide_border=true" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=mahmoud-ragab-dev&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
-
-<!-- ==================== CONTACT ==================== -->
 
 ## 🌐 Connect With Me
 
@@ -263,8 +231,10 @@ I practice Data Structures and Algorithms and solve coding problems using Python
 
 ---
 
-<h3 align="center">🌟 Learning Today, Building Tomorrow.</h3>
+<h3 align="center">
+  🌟 Learning Today, Building Tomorrow.
+</h3>
 
 <p align="center">
-  Thanks for visiting my profile! ⭐
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=120&section=footer" width="100%" />
 </p>
