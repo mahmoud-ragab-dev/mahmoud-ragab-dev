@@ -135,6 +135,43 @@ Hello! I'm **Mahmoud Ragab**, a Computer Science and Artificial Intelligence stu
 - Treasure Hunt Energy Optimization using BFS and Genetic Algorithm.
 - Machine Learning training and practical exercises.
 
+
+### 1. AI & Machine Learning – Training Level 0
+
+Practical assignments and projects completed during my beginner-level AI and Machine Learning training journey at Pathline.
+
+**Projects:**
+- House Price Prediction using Linear Regression
+- Student Performance Prediction using Classification
+
+**Topics Covered:**
+- Data Exploration and Analysis
+- Data Preprocessing
+- Linear Regression
+- Classification
+- Train-Test Split
+- Model Evaluation
+
+**Technologies:** Python, NumPy, Pandas, Matplotlib, Scikit-learn.
+
+[View Repository](https://github.com/mahmoud-ragab-dev/AI-Machine-Learning-Training-Level-0)
+
+
+### 2. Pathline – AI & Machine Learning Training
+
+Practical AI and Machine Learning projects completed during the Pathline Level 2 (Intermediate) training program.
+
+**Tasks & Projects:**
+- Data Preprocessing
+- Random Forest – Feature Importance Analysis
+- End-to-End Machine Learning Pipeline
+- CNN Image Classifier – Cats vs Dogs
+
+**Technologies:** Python, NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, Keras.
+
+[View Repository](https://github.com/mahmoud-ragab-dev/Pathline-AI-Machine-Learning)
+
+
 ### 📊 Data Analysis
 - Hotel Booking Data Analysis and Interactive Dashboard.
 - Excel Data Analysis and Visualization.
